@@ -9,7 +9,7 @@ int main() {
       tong_tien = 1LL* k*1678;
   }
   else if (k<=100) {
-    tong_tien = 50LL *1678+(k-50)*1734LL
+    tong_tien = 50LL *1678+(k-50)*1734LL;
   }
   else if (k<=200) {
     tong_tien = 50LL*1678+50LL*1734+(k-100)*2014LL;
