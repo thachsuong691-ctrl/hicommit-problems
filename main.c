@@ -2,8 +2,8 @@
 
 int main() {
   int k;
-  long long tong_tien = 0;
-  scanf("%d", &k);
+  long long k,tien = 0;
+  scanf("%lld", &k);
   
   if (k<=50) {
       tong_tien = k*1678;
@@ -24,7 +24,7 @@ int main() {
     tong_tien = 50*1678+50*1734+100*2014+100*2536+100*2834*(k-400)*2927;
   }
       
-  printf("%d", tong_tien);
+  printf("%lld", tong_tien);
   
   return 0;
 }
