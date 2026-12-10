@@ -18,10 +18,10 @@ int main() {
     tong_tien =50LL*1678+50LL*17341+100LL*2014+(k-200)*2536LL;
   }
   else if (k<=400) {
-    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+(k-300)*2834LL;
+    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+(k-300)*2834;
   }
   else {
-    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+100LL*2834*(k-400)*2927LL;
+    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+100LL*2834+(k-400)*2927;
   }
       
   printf("%lld", tong_tien);
