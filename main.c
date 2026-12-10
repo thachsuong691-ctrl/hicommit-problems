@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  int k;
+  int k,tong_tien
   long long tong_tien = 0;
   scanf("%d", &k);
   
@@ -9,7 +9,7 @@ int main() {
       tong_tien = k*1678;
   }
   else if (k<=100) {
-    tong_tien = 50LL*1678+(k-50)*1734;
+    tong_tien = 50LL*1678+50*1734;
   }
   else if (k<=200) {
     tong_tien = 50LL*1678+50LL*1734+(k-100)*2014LL;
