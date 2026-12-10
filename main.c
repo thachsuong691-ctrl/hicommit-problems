@@ -2,7 +2,7 @@
 
 int main() {
   int k;
-  long long tong_tien = 0;
+  long long tongtien = 0;
   scanf("%d", &k);
   
   if (k<=50) {
