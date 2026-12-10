@@ -6,7 +6,7 @@ int main() {
   scanf("%d", &k);
   
   if (k<=50) {
-      tongtien = k*1LL*1678LL;
+      tongtien = k*1LL*1678;
   }
   else if (k<=100) {
     tongtien = 50LL*1678 + (k-50)*1734LL;
