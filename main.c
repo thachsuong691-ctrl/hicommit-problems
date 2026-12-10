@@ -2,26 +2,26 @@
 
 int main() {
   int k;
-  long long  tong_tien = 0;
-  scanf("%lld", &k);
+  long long tong_tien = 0;
+  scanf("%d", &k);
   
   if (k<=50) {
-      tong_tien = k*1678;
+      tong_tien = 1LL* k*1678;
   }
   else if (k<=100) {
-    tong_tien = 50*1678+(k-50)*1734;
+    tong_tien = 50LL *1678+(k-50)*1734LL
   }
   else if (k<=200) {
-    tong_tien = 50*1678+50*1734+(k-100)*2014;
+    tong_tien = 50LL*1678+50LL*1734+(k-100)*2014LL;
   }
   else if (k<=300) {
-    tong_tien =50*1678+50*17341+100*2014+(k-200)*2536;
+    tong_tien =50LL*1678+50LL*17341+100LL*2014+(k-200)*2536LL;
   }
   else if (k<=400) {
-    tong_tien = 50*1678+50*1734+100*2014+100*2536+(k-300)*2834;
+    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+(k-300)*2834LL;
   }
   else {
-    tong_tien = 50*1678+50*1734+100*2014+100*2536+100*2834*(k-400)*2927;
+    tong_tien = 50LL*1678+50LL*1734+100LL*2014+100LL*2536+100LL*2834*(k-400)*2927LL;
   }
       
   printf("%lld", tong_tien);
