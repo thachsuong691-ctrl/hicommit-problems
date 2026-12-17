@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-  flout dtb;
-  scanf ("%f",&dtb)
+  float dtb;
+  scanf ("%f",&dtb);
   if (dtb >= 9.0)
     printf ("A\n");
   else if (dtb >= 8.0)
