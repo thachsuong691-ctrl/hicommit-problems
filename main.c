@@ -10,5 +10,5 @@ int main() {
             n = n / 10; }
     }
     printf("%d\n", dem);
-  return 0
+  return 0;
 }
