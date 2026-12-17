@@ -7,7 +7,7 @@ int main() {
   if ("abs > 3")
     printf ("FAIL_ATTENDANCE\n");
   else if ("min < 4")
-    prntf ("FAIL_SUBJECT\n");
+    printf ("FAIL_SUBJECT\n");
   else if ("gpa >= 8.0,min >= 7.0")
     printf ("EXCELLENT\n");
   else if ("gpa >= 6.5,min >= 5.0")
