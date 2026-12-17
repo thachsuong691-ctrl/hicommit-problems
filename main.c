@@ -2,6 +2,9 @@
 int main() {
     int d, m, y;
     scanf("%d %d %d", &d, &m, &y);
+  if (y <= 0) {
+    printf("INVALID\n");
+}
     if (m < 1 || m > 12) {
         printf("INVALID\n"); }
     else if (d < 1) {
