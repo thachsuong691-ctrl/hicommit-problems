@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-  int n,i = 2
-  int dem = 0
+  int n,i = 1;
+  int dem = 0;
   scanf("%d",&n);
   while (i<n) {
     if (n % i == 0) {
